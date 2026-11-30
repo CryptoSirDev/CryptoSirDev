@@ -22,6 +22,19 @@ A community faucet built to support the FloofyChain ecosystem.
 
 **Live service:** https://faucet.floofychain.com/
 
+### ⛏️ [FloofyWebMiner](https://github.com/CryptoSirDev/FloofyWebMiner)
+
+A voluntary, browser-based RandomX mining project that rewards accepted share difficulty with FLOOF.
+
+- 🧮 **0.005 FLOOF per 10,000 accepted share difficulty**, credited proportionally
+- ✅ Explicit mining consent, adjustable CPU mining threads and visible hashrate
+- 💰 Wallet-linked balances with withdrawals starting at 1 FLOOF
+- 🔐 Authenticated payout integration using the existing faucet wallet
+- 🛡️ Persistent reward accounting, duplicate-payment safeguards and a global withdrawal cap of 2,000 FLOOF per 24 hours
+- 🔎 Transaction IDs linked to the FloofyChain Explorer
+
+**Web Miner:** https://rpc.floofychain.com/miner.html
+
 ### 🐹 [FloofyChain Web Wallet — Experimental Prototype](https://github.com/CryptoSirDev/floofy-web-wallet)
 
 A community-built browser wallet research project using **React, TypeScript, Vite and Node.js**.
@@ -53,7 +66,7 @@ Experimenting with cryptocurrency website development, design and open-source pr
 
 ## 🐾 FloofyChain Community
 
-I contribute to the FloofyChain community through Discord moderation, managing content for the project's official X account, and building practical community tools such as the faucet and wallet prototype.
+I contribute to the FloofyChain community through Discord moderation, managing content for the project's official X account, and building practical community tools such as the faucet, WebMiner and wallet prototypes.
 
 I enjoy collaborating with other builders and helping open-source crypto communities grow.
 
