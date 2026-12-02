@@ -1,4 +1,4 @@
-# 👋 Hey there! I'm CryptoSir!
+# 👋 Hey there! I'm CryptoSirDev!
 
 ### 💻 Developer | 🔗 Crypto Enthusiast | 🐹 FloofyChain Community Contributor
 
@@ -47,19 +47,22 @@ A community-built browser wallet research project using **React, TypeScript, Vit
 
 > ⚠️ Research prototype only. It has not been audited and should not be used to store real funds. It is an independent community experiment, not the official FloofyChain wallet.
 
-### 🖥️ FloofyWallet Desktop — Python/PyQt5 (Work in Progress)
+### 🖥️ [FloofyWallet Desktop — v1.0.0](https://github.com/CryptoSirDev/floofywallet)
 
-A lightweight, community-developed desktop wallet for the FloofyChain ecosystem, built using **Python and PyQt5**, with a focus on security, simplicity and native Windows usability.
+An open-source, non-custodial desktop wallet for FloofyChain, built with **Python and PyQt5**. The first public experimental release is now available for Windows!
 
-- 🐍 Native desktop application using Python and PyQt5
-- 🔑 Wallet creation and import workflows
-- 🔐 Local wallet protection and key management
-- 💰 Balance, receive and transaction preview interfaces
-- 🛡️ UTXO validation and transaction safety checks
-- 🧪 Automated regression tests for wallet functionality
-- 🚧 Offline transaction signing and broadcasting under development
+- 🔑 Wallet creation and WIF private key import, with an encrypted local vault
+- ✍️ Local transaction signing and FLOOF transfers on mainnet
+- 📊 Dashboard, receive, send and automatically updated transaction history
+- 🔄 Replace-by-Fee (RBF), transaction recovery and automatic reconciliation
+- 🛡️ UTXO verification and persistent input reservation management
+- 🧪 342 automated test executions passed on RC3.1; mainnet RBF and Windows installation tested
+- 📦 Windows installer, portable ZIP and SHA-256 checksums
+- 🎨 Next planned release: **v1.1.0 — UI and usability improvements**
 
-> ⚠️ **Under active development.** Transaction broadcasting is not yet enabled. The application has not been audited and should not be used to store real funds. This is an independent community project.
+**[Download FloofyWallet v1.0.0](https://github.com/CryptoSirDev/floofywallet/releases/tag/v1.0.0)** · MIT License
+
+> ⚠️ Experimental public pre-release. Not independently audited; Windows binaries are unsigned. Use disposable test wallets and small test amounts only. This is an independent community project.
 
 ### 🌐 BoskaCoin Website
 
@@ -67,7 +70,7 @@ Experimenting with cryptocurrency website development, design and open-source pr
 
 ## 🐾 FloofyChain Community
 
-I contribute to the FloofyChain community through Discord moderation, managing content for the project's official X account, and building practical community tools such as the faucet, WebMiner and wallet prototypes.
+I contribute to the FloofyChain community through Discord moderation, managing content for the project's official X account, and building practical community tools such as the faucet, WebMiner and FloofyWallet.
 
 I enjoy collaborating with other builders and helping open-source crypto communities grow.
 
