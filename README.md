@@ -22,18 +22,19 @@ A community faucet built to support the FloofyChain ecosystem.
 
 **Live service:** https://faucet.floofychain.com/
 
-### ⛏️ [FloofyWebMiner](https://github.com/CryptoSirDev/FloofyWebMiner)
+### ⛏️ FloofyWebMiner
 
-A voluntary, browser-based RandomX mining project that rewards accepted share difficulty with FLOOF.
+A voluntary, browser-based RandomX mining tool that lets people **earn FLOOF without ASIC hardware** by contributing CPU work to the project's mining pool. Accepted shares earn proportional FLOOF rewards; browsers do not mine FloofyChain blocks directly.
 
-- 🧮 **0.005 FLOOF per 10,000 accepted share difficulty**, credited proportionally
-- ✅ Explicit mining consent, adjustable CPU mining threads and visible hashrate
-- 💰 Wallet-linked balances with withdrawals starting at 1 FLOOF
-- 🔐 Authenticated payout integration using the existing faucet wallet
-- 🛡️ Persistent reward accounting, duplicate-payment safeguards and a global withdrawal cap of 2,000 FLOOF per 24 hours
-- 🔎 Transaction IDs linked to the FloofyChain Explorer
+- 🧮 **0.20 FLOOF per 100,000 accepted share difficulty**, credited proportionally
+- ✅ Explicit mining consent, adjustable CPU mining threads and live hashrate
+- 💰 Wallet-linked reward balances with withdrawals starting at **1 FLOOF**
+- 🔐 Authenticated payouts to the original mining wallet address using the existing faucet wallet
+- 🛡️ Persistent reward accounting, duplicate-payment safeguards and a global miner withdrawal cap of **2,000 FLOOF per rolling 24 hours**
+- 🔎 Successful withdrawal transaction IDs linked to the FloofyChain Explorer
+- 🌓 Light/dark interface integrated into the official faucet website
 
-**Web Miner:** https://rpc.floofychain.com/miner.html
+**Live Web Miner:** https://faucet.floofychain.com/miner.html
 
 ### 🐹 [FloofyChain Web Wallet — Experimental Prototype](https://github.com/CryptoSirDev/floofy-web-wallet)
 
