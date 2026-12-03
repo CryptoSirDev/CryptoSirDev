@@ -47,9 +47,9 @@ A community-built browser wallet research project using **React, TypeScript, Vit
 
 > ⚠️ Research prototype only. It has not been audited and should not be used to store real funds. It is an independent community experiment, not the official FloofyChain wallet.
 
-### 🖥️ [FloofyWallet Desktop — v1.0.0](https://github.com/CryptoSirDev/floofywallet)
+### 🖥️ [FloofyWallet Desktop — v1.0.1](https://github.com/CryptoSirDev/floofywallet)
 
-An open-source, non-custodial desktop wallet for FloofyChain, built with **Python and PyQt5**. The first public experimental release is now available for Windows!
+An open-source, non-custodial desktop wallet for FloofyChain, built with **Python and PyQt5**. The latest public experimental release is available for Windows, with clearer mainnet terminology and an updated welcome screen.
 
 - 🔑 Wallet creation and WIF private key import, with an encrypted local vault
 - ✍️ Local transaction signing and FLOOF transfers on mainnet
@@ -60,9 +60,11 @@ An open-source, non-custodial desktop wallet for FloofyChain, built with **Pytho
 - 📦 Windows installer, portable ZIP and SHA-256 checksums
 - 🎨 Next planned release: **v1.1.0 — UI and usability improvements**
 
-**[Download FloofyWallet v1.0.0](https://github.com/CryptoSirDev/floofywallet/releases/tag/v1.0.0)** · MIT License
+**Your FLOOF, your keys, your future.** 💙
 
-> ⚠️ Experimental public pre-release. Not independently audited; Windows binaries are unsigned. Use disposable test wallets and small test amounts only. This is an independent community project.
+**[Download FloofyWallet v1.0.1](https://github.com/CryptoSirDev/floofywallet/releases/tag/v1.0.1)** · MIT License
+
+> ⚠️ Experimental public pre-release. Not independently audited; Windows binaries are unsigned. Use disposable wallets and small test amounts only. This is an independent community project.
 
 ### 🌐 BoskaCoin Website
 
